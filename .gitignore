@@ -1,0 +1,34 @@
+# Environments
+venv/
+env/
+.env
+.venv/
+env.bak/
+venv.bak/
+
+# Python, Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDEs / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Vector Database and Logs
+vector_db/
+*.log
+logs/
+
+# Build and Distribution
+build/
+dist/
+*.egg-info/
+*.egg

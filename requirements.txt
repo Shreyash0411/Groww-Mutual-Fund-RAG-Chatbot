@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langchain
+chromadb
+google-generativeai
+PyMuPDF
+python-dotenv
+sentence-transformers
+langchain-groq

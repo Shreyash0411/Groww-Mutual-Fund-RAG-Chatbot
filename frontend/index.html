@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HDFC Mutual Fund Assistant</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <div class="app-container">
+        <!-- Sidebar / Header Area -->
+        <div class="header-section">
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <h1>HDFC Fund Assistant</h1>
+            </div>
+            <div class="disclaimer">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                <p><strong>Strictly Facts-only.</strong><br>No investment advice or predictions.</p>
+            </div>
+        </div>
+
+        <!-- Main Chat Area -->
+        <div class="chat-section">
+            <div class="chat-history" id="chat-history">
+                <!-- Welcome Message -->
+                <div class="message bot-message">
+                    <div class="message-content">
+                        Hello! I am the HDFC Mutual Fund Assistant. I can provide strictly factual information regarding HDFC scheme details, exit loads, expense ratios, and historical facts based on official documents. How can I help you today?
+                    </div>
+                </div>
+            </div>
+            
+            <div class="chat-input-area">
+                <div class="suggestions" id="suggestions">
+                    <button class="suggestion-chip">What is the exit load for HDFC Mid-Cap fund?</button>
+                    <button class="suggestion-chip">Who are the fund managers for HDFC Small Cap?</button>
+                    <button class="suggestion-chip">What is the expense ratio of HDFC Gold ETF?</button>
+                </div>
+                <div class="input-wrapper">
+                    <input type="text" id="user-input" placeholder="Ask a factual question about HDFC funds..." autocomplete="off">
+                    <button id="send-btn" class="send-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

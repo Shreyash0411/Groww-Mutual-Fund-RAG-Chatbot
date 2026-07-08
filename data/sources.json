@@ -1,0 +1,50 @@
+[
+  {
+    "scheme_name": "HDFC Mid-Cap Opportunities Fund Direct Plan Growth",
+    "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
+    "document_type": "Scheme Facts",
+    "amc": "HDFC"
+  },
+  {
+    "scheme_name": "HDFC Small Cap Fund Direct Growth",
+    "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
+    "document_type": "Scheme Facts",
+    "amc": "HDFC"
+  },
+  {
+    "scheme_name": "HDFC Gold ETF Fund of Fund Direct Plan Growth",
+    "source_url": "https://groww.in/mutual-funds/hdfc-gold-etf-fund-of-fund-direct-plan-growth",
+    "document_type": "Scheme Facts",
+    "amc": "HDFC"
+  },
+  {
+    "scheme_name": "HDFC Multi Cap Fund Direct Growth",
+    "source_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth",
+    "document_type": "Scheme Facts",
+    "amc": "HDFC"
+  },
+  {
+    "scheme_name": "HDFC Large Cap Fund Direct Growth",
+    "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+    "document_type": "Scheme Facts",
+    "amc": "HDFC"
+  },
+  {
+    "scheme_name": "General",
+    "source_url": "https://www.amfiindia.com/investor-corner/knowledge-center/faq.html",
+    "document_type": "AMFI Guidelines",
+    "amc": "AMFI"
+  },
+  {
+    "scheme_name": "General",
+    "source_url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&ssid=14&smid=0",
+    "document_type": "SEBI Guidelines",
+    "amc": "SEBI"
+  },
+  {
+    "scheme_name": "General",
+    "source_url": "https://www.hdfcfund.com/investor-desk/faq",
+    "document_type": "AMC FAQ",
+    "amc": "HDFC"
+  }
+]
